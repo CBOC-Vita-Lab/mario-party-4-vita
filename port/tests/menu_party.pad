@@ -1,0 +1,16 @@
+# MP4 menus: mode wheel 0: Party mode through every setup page to the board
+log boot
+mash_until modeseldll START+A every 40 timeout 6000
+mash_to_state modewheel any A every 30 timeout 9000
+wait 90
+press_unless modewheel any B
+wait_state modewheel any timeout 3000
+wait 30
+press A
+wait 90
+press A
+wait_ovl mentdll timeout 3000
+mash_until w0 A every 40 timeout 9000
+wait 600
+shot party_board
+quit

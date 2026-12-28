@@ -1,0 +1,7 @@
+# GPU bench (vita_bench.txt): Beach Volley Folly, a menu of 2D pictures only, eight seconds
+mash_until modeseldll A,START every 20 timeout 12000
+wait_leave modeseldll timeout 3000
+wait 630
+shot menu
+wait 12
+quit

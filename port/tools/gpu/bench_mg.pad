@@ -1,0 +1,8 @@
+# GPU bench (vita_bench.txt): straight into a minigame, then eight seconds of play with the same presses in every run
+mash_until modeseldll A,START every 20 timeout 12000
+wait_leave modeseldll timeout 3000
+wait_pausable timeout 1500
+mash A every 16 for 480
+shot play
+wait 12
+quit

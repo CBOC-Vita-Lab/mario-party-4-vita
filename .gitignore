@@ -1,0 +1,8 @@
+build/
+__pycache__/
+*.pyc
+/orig/*/*
+!/orig/*/.gitkeep
+port/generated/casefix/
+*.iso
+*.rvz

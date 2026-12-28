@@ -1,0 +1,6 @@
+# Two-console scenes (MP5_TEST_SCENES): boot to the mode wheel, wait for the session, then each screen gets the input it needs.  Every console its own seat.
+wait 150
+mash_until modeseldll START+A every 40 timeout 6000
+mash_to_state modewheel any A every 40 timeout 9000
+wait_ovl mentDll timeout 60000
+auto_until none timeout 900000

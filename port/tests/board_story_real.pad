@@ -1,0 +1,9 @@
+# Story mode entered as a player does it (mentDll story setup, start with MP5_TEST_OVL=mentDll:1:0): character, difficulty, then the first board
+wait 300
+mash_until modeseldll A,START every 30 timeout 12000
+wait_leave modeseldll timeout 3000
+auto_until w01Dll timeout 40000
+auto_until instDll timeout 80000
+auto_until w01Dll timeout 60000
+wait 900
+quit

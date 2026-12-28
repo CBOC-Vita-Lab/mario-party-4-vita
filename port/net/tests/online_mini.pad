@@ -1,0 +1,11 @@
+# Online test, Mini-Game Mode: boot to the mode wheel, STOP (the page runs there), then play the mini-game menus
+log boot: skip logos, title
+wait 150
+mash_until modeseldll START+A every 40 timeout 6000
+mash_to_state modewheel any A every 40 timeout 9000
+log at the mode wheel: waiting for the online pages (no button presses)
+wait_ovl mgmodeDll timeout 60000
+log mini-game mode (session): mash A
+wait 200
+mash A,A,A,START every 30 for 9000
+log done

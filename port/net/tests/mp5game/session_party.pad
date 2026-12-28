@@ -1,0 +1,16 @@
+# Multiplayer test: boot to the mode wheel, STOP there (the harness opens the lobby and starts the party),
+# then play party setup + board + minigames.  Same script on every console (pad 0 = the console's own seat).
+log boot: skip logos, title
+wait 150
+mash_until modeseldll START+A every 40 timeout 6000
+mash_to_state modewheel any A every 40 timeout 9000
+log at the mode wheel: waiting for the session (no button presses)
+wait_ovl mentDll timeout 60000
+log party setup (session): mash A
+wait 200
+mash_until w0 A every 30 timeout 20000
+log board
+auto_until mstory3Dll timeout 200000
+log party results
+mash A every 40 for 6000
+mash_until modeseldll START every 60 timeout 20000

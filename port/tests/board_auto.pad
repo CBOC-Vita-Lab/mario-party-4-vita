@@ -1,0 +1,6 @@
+# Any board, hands off: use with MP5_TEST_BOARD=0..8 (port/runtime/state_probe.c), MP5_TEST_TURNS=N, MP5_TEST_BOARD_COM=1 (four CPUs),
+# MP5_TEST_STORY=1 (story rules).  Boot to the mode select, stand still until the hook jumps, then drive every screen.
+wait 300
+mash_until modeseldll A+START every 40 timeout 20000
+wait_leave modeseldll timeout 2000
+auto_until zzz timeout 1000000

@@ -1,0 +1,58 @@
+# touch to choose: the board's prompts, pause menu and settings with taps only (MP5_TEST_BOARD=0 MP5_TEST_ITEMS=0; check the [pick] lines of the log)
+touch on
+mash_until modeseldll A,START every 30 timeout 12000
+wait_leave modeseldll timeout 3000
+wait 400
+mash_to_state roll any A every 90 timeout 20000
+wait 60
+tap 460 395
+wait 200
+shot b2items
+press B
+wait 200
+wait_state roll any timeout 3000
+wait 30
+tap 460 426
+wait 200
+shot b2map
+swipe 72 0
+wait 60
+press B
+wait_state roll any timeout 3000
+wait 30
+tap 460 457
+wait 200
+shot b2zoom
+press B
+wait_state roll any timeout 3000
+wait 30
+wait 200
+press START
+wait 150
+tap 480 487
+wait 100
+shot b3_settings
+tap 300 200
+wait 100
+shot b4
+tap 480 230
+wait 60
+swipe 72 0
+wait 60
+shot b5
+press B
+wait 100
+shot b5b
+wait 60
+tap 460 395
+wait 200
+tap 480 200
+wait 200
+shot b6
+wait 200
+tap 800 100
+wait 100
+shot b7_jump
+wait 300
+shot b8
+quit

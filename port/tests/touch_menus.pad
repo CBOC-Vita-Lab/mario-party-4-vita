@@ -1,0 +1,54 @@
+# touch to choose: from the mode wheel to the board choice with taps only (check the [pick] lines of the log)
+touch on
+mash_until modeseldll START+A every 40 timeout 6000
+mash_to_state modewheel any A every 30 timeout 9000
+wait 60
+press_unless modewheel any B
+wait_state modewheel any timeout 3000
+wait 30
+tap 246 306
+wait 200
+tap 400 200
+wait_ovl mentdll timeout 2000
+mash_to_state ment 1 A every 60 timeout 3000
+wait 60
+tap 340 130
+wait 400
+tap 585 180
+wait 260
+tap 480 480
+wait 160
+shot c3
+tap 290 180
+wait 160
+tap 290 180
+wait 60
+tap 850 300
+wait 200
+tap 490 180
+wait 300
+tap 850 300
+wait 200
+shot c7
+tap 390 100
+wait 300
+tap 850 300
+wait 300
+tap 480 480
+wait 200
+shot d1
+tap 480 480
+wait 200
+shot d2
+tap 850 200
+wait 200
+shot d3
+tap 480 200
+wait 300
+shot e1
+tap 390 480
+wait 200
+shot e2
+wait 200
+shot e3
+quit

@@ -1,0 +1,5 @@
+/* host stub */
+#pragma once
+#include <stdint.h>
+#include <time.h>
+static inline int64_t sceKernelGetSystemTimeWide(void) { struct timespec t; clock_gettime(CLOCK_MONOTONIC, &t); return (int64_t) t.tv_sec * 1000000 + (int64_t) t.tv_nsec / 1000; }

@@ -1,0 +1,18 @@
+# Weak references of port/net that may stay empty (check_weak.py).  <vita|host|both> <symbol>   # why it is no loss
+both mp5net_audio_voices                    # an extra of the heavy digest that nobody provides; not compared between consoles
+both mp_update_note_latest                  # another port's notice "a newer version is available"; a join that needs one still says so (REJECT text)
+both hd_vita_common_dialog_ensure_init      # another port's dialog set-up; vlink_vita_radio.cpp then does it itself
+both pc_log_line                            # mp5net_log writes to stderr instead, which goes into the log
+both port_host_heap_log                     # a line about the C heap in the log
+vita host_probe_scene                       # test scenes
+host host_probe_scene                       # filled in test builds
+host NpLanWifiSetDirectPeer                 # Vita radio and Wi-Fi code
+host np_vita_radio_closing                  # the same
+host mp5_vita_is_pstv                       # the PC is no PS TV
+host mp5_report_error                       # problem reports: vita_report.c
+host mp5_report_online_live                 # the same
+host mp5_report_online_ready                # the same
+host mp5_report_pending                     # the same
+host mp5_report_pump                        # the same
+host mp5_report_queue                       # the same
+host mp5_report_what_line                   # the same
